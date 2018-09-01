@@ -8,5 +8,6 @@ Reading the right material in the right order can make it faster and I think oth
 **Opposite of stop making stupid people famous**
 
 # Optional Ideas
+Find where in the internet great people tread 
 
 # Trash Ideas
