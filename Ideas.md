@@ -9,7 +9,10 @@ Reading the right material in the right order can make it faster and I think oth
 
 > "The problem is that, as a beginner, you don't know what's good."
 
-Good learning resources can be found on the internet, [this is a good blogpost by Julia Evans](https://jvns.ca/blog/2018/09/01/who-pays-to-educate-developers-/) about the different kinds of learning resources available on the internet. 
+Good learning resources can be found on the internet, [this is a good blogpost by Julia Evans](https://jvns.ca/blog/2018/09/01/who-pays-to-educate-developers-/) about the different kinds of learning resources available on the internet.
+
+But the people are not always available so easily. Using people as a resource can have many use cases. Two use cases that I can think of right now.
+- If you
 
 
 # Optional Ideas
