@@ -7,8 +7,9 @@ Reading the right material in the right order can make it faster and I think oth
 
 **Make people who want to share knowledge accessible**
 
-> The problem is that, as a beginner, you don't know what's good. As a beginner, you don't know that this really will prevent any knee instability:
+> "The problem is that, as a beginner, you don't know what's good."
 
+Good learning resources can be found on the internet, [this is a good blogpost by Julia Evans](https://jvns.ca/blog/2018/09/01/who-pays-to-educate-developers-/) about the different kinds of learning resources available on the internet. 
 
 
 # Optional Ideas
