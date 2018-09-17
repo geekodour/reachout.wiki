@@ -1,6 +1,8 @@
 # Main Ideas
 **People are learning resources**
 
+A tweet that totally contradicts the idea of reachout: https://twitter.com/pcalcado/status/1037047608508907521
+
 > "Reading is faster than watching" - @naval
 
 Reading the right material in the right order can make it faster and I think other people in the community can help with that. ReachOut project is all about an attempt to connect a learner to others learners and people in their respective fields.
